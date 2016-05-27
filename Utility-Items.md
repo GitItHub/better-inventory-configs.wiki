@@ -1,0 +1,1 @@
+This is a package with some special items. Adds some ore weapons and The Neverending Story references.
