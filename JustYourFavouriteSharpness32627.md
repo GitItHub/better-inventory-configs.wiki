@@ -1,0 +1,1 @@
+Adds a Diamond Sword with Sharpness 32627.
